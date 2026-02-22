@@ -1,0 +1,16 @@
+// OpenSourceDebug.xcconfig
+// Debug configuration for open source builds
+
+// Inherit from the base debug configuration if it exists
+// #include "Debug.xcconfig"
+
+// Debug-specific build settings
+DEBUG_INFORMATION_FORMAT = dwarf-with-dsym
+ENABLE_TESTABILITY = YES
+GCC_OPTIMIZATION_LEVEL = 0
+SWIFT_OPTIMIZATION_LEVEL = -Onone
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG
+GCC_PREPROCESSOR_DEFINITIONS = DEBUG=1
+ONLY_ACTIVE_ARCH = YES
+ENABLE_NS_ASSERTIONS = YES
+VALIDATE_PRODUCT = NO

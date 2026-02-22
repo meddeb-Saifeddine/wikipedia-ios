@@ -1249,11 +1249,19 @@ NSString *const WMFLanguageVariantAlertsLibraryVersion = @"WMFLanguageVariantAle
             [self dismissPresentedViewControllers];
             [self setSelectedIndex:WMFAppTabTypePlaces];
             [self.currentTabNavigationController popToRootViewControllerAnimated:animated];
-            NSURL *articleURL = activity.wmf_linkURL;
-            if (articleURL) {
-                // For "View on a map" action to succeed, view mode has to be set to map.
-                [[self placesViewController] updateViewModeToMap];
-                [[self placesViewController] showArticleURL:articleURL];
+            NSNumber *latNum = activity.userInfo[@"WMFPlacesCoordinateLat"];
+            NSNumber *lonNum = activity.userInfo[@"WMFPlacesCoordinateLon"];
+            if (latNum != nil && lonNum != nil) {
+                double lat = [latNum doubleValue];
+                double lon = [lonNum doubleValue];
+                NSString *name = activity.userInfo[@"WMFPlacesCoordinateName"];
+                [[self placesViewController] wmf_navigateToCoordinateWithLatitude:lat longitude:lon name:name];
+            } else {
+                NSURL *articleURL = activity.wmf_linkURL;
+                if (articleURL) {
+                    [[self placesViewController] updateViewModeToMap];
+                    [[self placesViewController] showArticleURL:articleURL];
+                }
             }
         } break;
         case WMFUserActivityTypeContent: {

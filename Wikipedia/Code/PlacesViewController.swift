@@ -2076,6 +2076,22 @@ class PlacesViewController: ArticleLocationCollectionViewController, UISearchBar
         recenterOnUserLocation(self)
     }
 
+    @objc public func wmf_navigateToCoordinate(withLatitude lat: Double, longitude lon: Double, name: String?) {
+            guard view != nil else { return }
+            updateViewModeToMap()
+            let coordinate = CLLocationCoordinate2D(latitude: lat, longitude: lon)
+            let span = MKCoordinateSpan(latitudeDelta: 0.05, longitudeDelta: 0.05)
+            let region = MKCoordinateRegion(center: coordinate, span: span)
+            mapRegion = region
+            performDefaultSearchIfNecessary(withRegion: region)
+            if let name = name, !name.isEmpty {
+                let annotation = MKPointAnnotation()
+                annotation.coordinate = coordinate
+                annotation.title = name
+                mapView.addAnnotation(annotation)
+            }
+        }
+    
     @objc public func showArticleURL(_ articleURL: URL) {
         guard let article = dataStore.fetchArticle(with: articleURL), let title = articleURL.wmf_title,
               view != nil else { // force view instantiation

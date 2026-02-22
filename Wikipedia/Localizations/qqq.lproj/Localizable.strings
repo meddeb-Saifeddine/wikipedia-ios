@@ -242,6 +242,7 @@
 "crimean-tatar-variants-alert-title" = "Title of alert used to inform users about Crimean Tatar variant support.";
 "customize-action-title" = "Title for action that allows users to customize their preferences.";
 "data-migration-status" = "Message displayed during a long running data migration.";
+"deep-link-rate-limit-error" = "Error message shown when deep link rate limit is exceeded";
 "description-add-title" = "Title text for description addition screen";
 "description-article-introduction-warning-message" = "Description of alert dialouge to show ordering is different";
 "description-edit-for-article" = "String describing which article description is being edited. $1 is replaced with the article title";

@@ -242,6 +242,7 @@
 "crimean-tatar-variants-alert-title" = "Updates to Crimean Tatar variant support";
 "customize-action-title" = "Customize";
 "data-migration-status" = "Updating...";
+"deep-link-rate-limit-error" = "Too many requests. Please try again in a moment.";
 "description-add-title" = "Add description";
 "description-article-introduction-warning-message" = "The ordering of elements will be different in the editing view than article view.";
 "description-edit-for-article" = "Article description for $1";

@@ -1965,6 +1965,14 @@
 		BCCB813E1C110702008BC602 /* NSDate+WMFPOTDTitle.m in Sources */ = {isa = PBXBuildFile; fileRef = BCCB813C1C110702008BC602 /* NSDate+WMFPOTDTitle.m */; };
 		BCD3200A1C6EC6BC00317D08 /* NSTimeZone+WMFTestingUtils.m in Sources */ = {isa = PBXBuildFile; fileRef = BCD320091C6EC6BC00317D08 /* NSTimeZone+WMFTestingUtils.m */; };
 		BCD557BB1C45B1600060A51A /* UIApplication+VisualTestUtils.m in Sources */ = {isa = PBXBuildFile; fileRef = BCD557BA1C45B1600060A51A /* UIApplication+VisualTestUtils.m */; };
+		C64ADAD12F4655200020B496 /* LocationsDeepLinkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C64ADAD02F46551D0020B496 /* LocationsDeepLinkManager.swift */; };
+		C64ADAD22F4655200020B496 /* LocationsDeepLinkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C64ADAD02F46551D0020B496 /* LocationsDeepLinkManager.swift */; };
+		C64ADAD32F4655200020B496 /* LocationsDeepLinkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C64ADAD02F46551D0020B496 /* LocationsDeepLinkManager.swift */; };
+		C64ADE1F2F4910B50020B496 /* DeeplinkRateManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C64ADE1E2F4910AF0020B496 /* DeeplinkRateManager.swift */; };
+		C64ADE202F4910B50020B496 /* DeeplinkRateManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C64ADE1E2F4910AF0020B496 /* DeeplinkRateManager.swift */; };
+		C64ADE212F4910B50020B496 /* DeeplinkRateManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C64ADE1E2F4910AF0020B496 /* DeeplinkRateManager.swift */; };
+		C64ADE2C2F4912990020B496 /* DeeplinkRateLimiterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C64ADE2B2F4912920020B496 /* DeeplinkRateLimiterTests.swift */; };
+		C64ADE422F4914DD0020B496 /* DeeplinkManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C64ADE412F4914D10020B496 /* DeeplinkManagerTests.swift */; };
 		D4991439181D51DE00E6073C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D4991438181D51DE00E6073C /* Foundation.framework */; };
 		D499143B181D51DE00E6073C /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D499143A181D51DE00E6073C /* CoreGraphics.framework */; };
 		D499143D181D51DE00E6073C /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D499143C181D51DE00E6073C /* UIKit.framework */; };
@@ -3613,7 +3621,6 @@
 		7AFA21BA20110D7900E957E7 /* HintViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = HintViewController.xib; sourceTree = "<group>"; };
 		7AFEB1BB1FA236A100B8DF32 /* UIViewController+Peekable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIViewController+Peekable.swift"; sourceTree = "<group>"; };
 		7AFEB3F41FE8511700D7BC57 /* SavedArticlesCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedArticlesCollectionViewCell.swift; sourceTree = "<group>"; };
-		81B26C372E6D757400EADB09 /* OpenSourceDebug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = OpenSourceDebug.xcconfig; sourceTree = "<group>"; };
 		830177F91FBF3E490005681C /* ReadingListsAPIController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ReadingListsAPIController.swift; path = "WMF Framework/ReadingListsAPIController.swift"; sourceTree = SOURCE_ROOT; };
 		830177FB1FBF3EF70005681C /* NSManagedObjectContext+WMFUtilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NSManagedObjectContext+WMFUtilities.swift"; sourceTree = "<group>"; };
 		83023C0420E51DDF00EC7592 /* SearchLanguagesBarViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchLanguagesBarViewController.swift; sourceTree = "<group>"; usesTabs = 0; };
@@ -4197,6 +4204,11 @@
 		BCD557B91C45B1600060A51A /* UIApplication+VisualTestUtils.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = "UIApplication+VisualTestUtils.h"; path = "WikipediaUnitTests/Code/UIApplication+VisualTestUtils.h"; sourceTree = SOURCE_ROOT; };
 		BCD557BA1C45B1600060A51A /* UIApplication+VisualTestUtils.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "UIApplication+VisualTestUtils.m"; path = "WikipediaUnitTests/Code/UIApplication+VisualTestUtils.m"; sourceTree = SOURCE_ROOT; };
 		BCF012321AD2FA38008D3675 /* assets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = assets; sourceTree = "<group>"; };
+		C64ADACA2F4652CC0020B496 /* ConfigurationsOpenSourceDebug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = ConfigurationsOpenSourceDebug.xcconfig; sourceTree = "<group>"; };
+		C64ADAD02F46551D0020B496 /* LocationsDeepLinkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationsDeepLinkManager.swift; sourceTree = "<group>"; };
+		C64ADE1E2F4910AF0020B496 /* DeeplinkRateManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeeplinkRateManager.swift; sourceTree = "<group>"; };
+		C64ADE2B2F4912920020B496 /* DeeplinkRateLimiterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeeplinkRateLimiterTests.swift; sourceTree = "<group>"; };
+		C64ADE412F4914D10020B496 /* DeeplinkManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeeplinkManagerTests.swift; sourceTree = "<group>"; };
 		D4991435181D51DE00E6073C /* Wikipedia.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Wikipedia.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D4991438181D51DE00E6073C /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
 		D499143A181D51DE00E6073C /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
@@ -6795,7 +6807,6 @@
 		81B26C352E6D733A00EADB09 /* Configurations */ = {
 			isa = PBXGroup;
 			children = (
-				81B26C372E6D757400EADB09 /* OpenSourceDebug.xcconfig */,
 			);
 			path = Configurations;
 			sourceTree = "<group>";
@@ -7600,6 +7611,7 @@
 		BC7C3A371C0FF94A0057F023 /* Code */ = {
 			isa = PBXGroup;
 			children = (
+				C64ADACF2F46550F0020B496 /* DeeplinkManager */,
 				83796B012C9C6F6000E55C69 /* Coordinators */,
 				D84C36461F32485E00895FA1 /* Model */,
 				D818D37F1ED725240076110D /* View Controllers */,
@@ -7616,6 +7628,7 @@
 		BC7C3A381C0FF9620057F023 /* Code */ = {
 			isa = PBXGroup;
 			children = (
+				C64ADE2A2F49128B0020B496 /* Deeplink */,
 				6714D6C9245A2B6A00CE5A4A /* Manual Tests */,
 				BCA6764F1AC05FE200A16160 /* Utilities */,
 				BCD67E7D1C1F12F2005179E1 /* Tests */,
@@ -7878,6 +7891,24 @@
 			name = "Face Detection";
 			sourceTree = "<group>";
 		};
+		C64ADACF2F46550F0020B496 /* DeeplinkManager */ = {
+			isa = PBXGroup;
+			children = (
+				C64ADE1E2F4910AF0020B496 /* DeeplinkRateManager.swift */,
+				C64ADAD02F46551D0020B496 /* LocationsDeepLinkManager.swift */,
+			);
+			path = DeeplinkManager;
+			sourceTree = "<group>";
+		};
+		C64ADE2A2F49128B0020B496 /* Deeplink */ = {
+			isa = PBXGroup;
+			children = (
+				C64ADE412F4914D10020B496 /* DeeplinkManagerTests.swift */,
+				C64ADE2B2F4912920020B496 /* DeeplinkRateLimiterTests.swift */,
+			);
+			path = Deeplink;
+			sourceTree = "<group>";
+		};
 		D499142C181D51DE00E6073C = {
 			isa = PBXGroup;
 			children = (
@@ -7897,6 +7928,7 @@
 				67623E0D2AFD2897007488C7 /* WikipediaUITests */,
 				D4991436181D51DE00E6073C /* Products */,
 				679603972C5D48CC009606C4 /* Frameworks */,
+				C64ADACA2F4652CC0020B496 /* ConfigurationsOpenSourceDebug.xcconfig */,
 			);
 			sourceTree = "<group>";
 			usesTabs = 0;
@@ -9953,6 +9985,7 @@
 				67E5A1E829E6ED3400BADF20 /* WMFTestConstants.m in Sources */,
 				004281B525E6EFC4004945B3 /* LSHTTPRequestDiff.m in Sources */,
 				A452F9F924081A5500D8ED09 /* MockCLHeading.swift in Sources */,
+				C64ADE2C2F4912990020B496 /* DeeplinkRateLimiterTests.swift in Sources */,
 				00A8F58626BDD5E700175B8E /* WidgetSampleContentTests.swift in Sources */,
 				B0E8089C1C0D165B0065EBC0 /* XCTestCase+SwiftDefaults.swift in Sources */,
 				BCD3200A1C6EC6BC00317D08 /* NSTimeZone+WMFTestingUtils.m in Sources */,
@@ -9974,6 +10007,7 @@
 				004281B225E6EFC4004945B3 /* LSStubRequest.m in Sources */,
 				004281C025E6EFC4004945B3 /* NSString+Matcheable.m in Sources */,
 				835021BA2CD1496E00D0CB5E /* SinglePageWebViewParseDonationTests.swift in Sources */,
+				C64ADE422F4914DD0020B496 /* DeeplinkManagerTests.swift in Sources */,
 				004281C425E6EFC4004945B3 /* LSRegexMatcher.m in Sources */,
 				004281C225E6EFC4004945B3 /* LSDataMatcher.m in Sources */,
 				004281C625E6EFC4004945B3 /* NSString+Nocilla.m in Sources */,
@@ -10160,6 +10194,7 @@
 				B0B423611EF9D69C00D3DC4C /* OnThisDayViewController.swift in Sources */,
 				0042813125E6E841004945B3 /* NYTPhotosDataSource.m in Sources */,
 				6730D8DF2A05BFB50035255B /* EditorViewController.swift in Sources */,
+				C64ADE1F2F4910B50020B496 /* DeeplinkRateManager.swift in Sources */,
 				B0CD9DDA1F70997300051843 /* WMFWelcomeExplorationAnimationView.swift in Sources */,
 				83CA612A20D1675800EF0C4A /* ExploreCardViewController.swift in Sources */,
 				D8FEECCD1DE3729400B883F0 /* WMFChange.m in Sources */,
@@ -10391,6 +10426,7 @@
 				0042812525E6E841004945B3 /* NYTPhotoTransitionController.m in Sources */,
 				0EF2249A1CC5536200FDF78E /* WMFLanguageCell.m in Sources */,
 				7A1469BD220BBE44000A20F1 /* EditHintViewController.swift in Sources */,
+				C64ADAD12F4655200020B496 /* LocationsDeepLinkManager.swift in Sources */,
 				0042813525E6E841004945B3 /* NYTPhotoDismissalInteractionController.m in Sources */,
 				6782DBA92343B7FC003FA21B /* DiffHeaderEditorView.swift in Sources */,
 				7A6ED50D20ADBF950001849F /* SessionsFunnel.swift in Sources */,
@@ -11460,12 +11496,14 @@
 				8320331C22B90528004A9EDA /* NavigationStateController.swift in Sources */,
 				D8CE260C1E698E2400DAE2E0 /* MapUtilities.swift in Sources */,
 				678D79FD235E59B2006161FF /* DiffListUneditedViewModel.swift in Sources */,
+				C64ADE212F4910B50020B496 /* DeeplinkRateManager.swift in Sources */,
 				3717C38D2CAB2A0D00978DB2 /* YearInReviewCoordinator.swift in Sources */,
 				67134A1928A73C0A00BA0BB9 /* TalkPageReplyComposeController.swift in Sources */,
 				D8CE26101E698E2400DAE2E0 /* UIViewController+WMFStoryboardUtilities.swift in Sources */,
 				B0016CBA21354D9D00FA1096 /* AutoLayoutSafeMultiLineButton.swift in Sources */,
 				7A73B48321E54B4200249E09 /* EditorNavigationItemController.swift in Sources */,
 				006ABEEA2901E8F600722DF8 /* VanishAccountWarningView.swift in Sources */,
+				C64ADAD32F4655200020B496 /* LocationsDeepLinkManager.swift in Sources */,
 				671DF9C325F2AE4E0011799E /* ArticleDescriptionControlling.swift in Sources */,
 				D8CE26121E698E2400DAE2E0 /* TableOfContentsPresentationController.swift in Sources */,
 				830795252C9DB3C100E453BD /* LogoutCoordinatorDelegate.swift in Sources */,
@@ -12019,12 +12057,14 @@
 				8320331D22B90529004A9EDA /* NavigationStateController.swift in Sources */,
 				D8EC3F0B1E9BDA35006712EB /* MapUtilities.swift in Sources */,
 				678D79FE235E59B2006161FF /* DiffListUneditedViewModel.swift in Sources */,
+				C64ADE202F4910B50020B496 /* DeeplinkRateManager.swift in Sources */,
 				3717C38C2CAB2A0D00978DB2 /* YearInReviewCoordinator.swift in Sources */,
 				67134A1828A73C0A00BA0BB9 /* TalkPageReplyComposeController.swift in Sources */,
 				D8EC3F0F1E9BDA35006712EB /* UIViewController+WMFStoryboardUtilities.swift in Sources */,
 				B0016CBB21354D9D00FA1096 /* AutoLayoutSafeMultiLineButton.swift in Sources */,
 				7A73B48421E54B4200249E09 /* EditorNavigationItemController.swift in Sources */,
 				006ABEE92901E8F600722DF8 /* VanishAccountWarningView.swift in Sources */,
+				C64ADAD22F4655200020B496 /* LocationsDeepLinkManager.swift in Sources */,
 				671DF9C225F2AE4E0011799E /* ArticleDescriptionControlling.swift in Sources */,
 				D8EC3F111E9BDA35006712EB /* TableOfContentsPresentationController.swift in Sources */,
 				830795232C9DB3C100E453BD /* LogoutCoordinatorDelegate.swift in Sources */,
@@ -14130,7 +14170,6 @@
 		};
 		D4991468181D51DF00E6073C /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 81B26C372E6D757400EADB09 /* OpenSourceDebug.xcconfig */;
 			buildSettings = {
 				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_SECURITY_FLOATLOOPCOUNTER = YES;
@@ -16679,7 +16718,7 @@
 				00021DFC24D48EFE00476F97 /* Experimental */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 		0E8380761D64989F0076EDE4 /* Build configuration list for PBXNativeTarget "ContinueReadingWidget" */ = {
 			isa = XCConfigurationList;
@@ -16695,7 +16734,7 @@
 				D858A7FD1DA6DBC8009C3DEB /* Experimental */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 		67623E1C2AFD289D007488C7 /* Build configuration list for PBXNativeTarget "WikipediaUITests" */ = {
 			isa = XCConfigurationList;
@@ -16711,7 +16750,7 @@
 				67623E1B2AFD289D007488C7 /* Experimental */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 		676C865726D40AEB00A704C1 /* Build configuration list for PBXNativeTarget "NotificationServiceExtension" */ = {
 			isa = XCConfigurationList;
@@ -16727,7 +16766,7 @@
 				676C865626D40AEB00A704C1 /* Experimental */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 		BC42735A1A7C736800068882 /* Build configuration list for PBXNativeTarget "WikipediaUnitTests" */ = {
 			isa = XCConfigurationList;
@@ -16743,7 +16782,7 @@
 				D858A7FC1DA6DBC8009C3DEB /* Experimental */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 		D4991430181D51DE00E6073C /* Build configuration list for PBXProject "Wikipedia" */ = {
 			isa = XCConfigurationList;
@@ -16759,7 +16798,7 @@
 				D858A7FA1DA6DBC8009C3DEB /* Experimental */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 		D499146A181D51DF00E6073C /* Build configuration list for PBXNativeTarget "Wikipedia" */ = {
 			isa = XCConfigurationList;
@@ -16775,7 +16814,7 @@
 				D858A7FB1DA6DBC8009C3DEB /* Experimental */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 		D844D97B1D6CB2600042D692 /* Build configuration list for PBXNativeTarget "WMF" */ = {
 			isa = XCConfigurationList;
@@ -16791,7 +16830,7 @@
 				D858A8001DA6DBC8009C3DEB /* Experimental */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 		D8479FC01F222FE90025FD7A /* Build configuration list for PBXNativeTarget "Wikipedia Stickers" */ = {
 			isa = XCConfigurationList;
@@ -16807,7 +16846,7 @@
 				D8479FBF1F222FE90025FD7A /* Experimental */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 		D870216F1EBA63EF000D02D6 /* Build configuration list for PBXNativeTarget "localization" */ = {
 			isa = XCConfigurationList;
@@ -16823,7 +16862,7 @@
 				D870216E1EBA63EF000D02D6 /* Experimental */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 		D8B589A921CD05080027083A /* Build configuration list for PBXNativeTarget "languages" */ = {
 			isa = XCConfigurationList;
@@ -16839,7 +16878,7 @@
 				D8B589BA21CD05080027083A /* Experimental */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 		D8CE26A81E698E2400DAE2E0 /* Build configuration list for PBXNativeTarget "Experimental" */ = {
 			isa = XCConfigurationList;
@@ -16855,7 +16894,7 @@
 				D8CE26AE1E698E2400DAE2E0 /* Experimental */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 		D8EC3FA81E9BDA35006712EB /* Build configuration list for PBXNativeTarget "Staging" */ = {
 			isa = XCConfigurationList;
@@ -16871,7 +16910,7 @@
 				D8EC3FB31E9BDA35006712EB /* Experimental */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
 
